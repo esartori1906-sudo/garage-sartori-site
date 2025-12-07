@@ -1,0 +1,184 @@
+/* =====================
+   COULEURS & BASE
+===================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* =====================
+   HEADER / NAV
+===================== */
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #111;
+}
+
+header img {
+    height: 120px;
+}
+
+nav {
+    background-color: #e30613;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* =====================
+   CONTENU
+===================== */
+.content {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #f5c400;
+}
+
+/* =====================
+   TABLE HORAIRES
+===================== */
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 20px;
+}
+
+td {
+    padding: 10px 25px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+/* =====================
+   SERVICES
+===================== */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background-color: #111;
+    border: 2px solid #e30613;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card h2 {
+    margin-top: 0;
+    color: #f5c400;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(227, 6, 19, 0.7);
+}
+/* =====================
+   ACCUEIL / HOME
+===================== */
+.home {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero {
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #f5c400;
+}
+
+.tagline {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #e30613;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 2px solid #e30613;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #b30510;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #f5c400;
+    border-color: #f5c400;
+}
+
+.btn-outline:hover {
+    background-color: #f5c400;
+    color: #000;
+}
+
+/* Blocs info accueil */
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.home-block {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.home-block h2 {
+    margin-top: 0;
+    color: #f5c400;
+}
